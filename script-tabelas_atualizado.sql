@@ -250,14 +250,38 @@ VALUES
 -- ===============================================
 -- ATIVAÇÃO (fornecedor ativou o cliente)
 -- ===============================================
-INSERT INTO ativacao(idFornecedor, idCliente) VALUES
-(1,4),
-(1,5),
-(2,6),
-(2,7),
-(3,8),
-(1,9),
-(3,10);
+INSERT INTO ativacao
+(idFornecedor, idCliente, chave_projeto_cliente)
+VALUES
+(1,4,'KAN'),
+(1,5,'KAN'),
+(2,6,'KAN'),
+(2,7,'KAN'),
+(3,8,'KAN'),
+(1,9,'KAN'),
+(3,10,'KAN');
+
+-- =========================================================
+-- CONFIGURAÇÃO DO JIRA POR EMPRESA
+-- =========================================================
+
+INSERT INTO jira_config
+(empresaId, url_jira, email_api, token_api, chave_projeto)
+VALUES
+-- Fornecedores (um projeto para todos os clientes)
+(1,  'https://siemens-exemplo.atlassian.net',    'lidia.almeida@siemens.com',            'TOKEN_FICTICIO_SIEMENS',    'CLP'),
+(2,  'https://schneider-exemplo.atlassian.net',  'paulo.vieira@schneider-electric.com',  'TOKEN_FICTICIO_SCHNEIDER',  'CLP'),
+(3,  'https://rockwell-exemplo.atlassian.net',   'sergio.lopes@rockwellautomation.com',  'TOKEN_FICTICIO_ROCKWELL',   'CLP'),
+
+-- Clientes (chave fica em ativacao)
+(4,  'https://mitsubishi-exemplo.atlassian.net', 'rogerio.andrade@mitsubishi.com',       'TOKEN_FICTICIO_MITSUBISHI', NULL),
+(5,  'https://petrobras-exemplo.atlassian.net',  'carlos.mendes@petrobras.com',          'TOKEN_FICTICIO_PETROBRAS',  NULL),
+(6,  'https://vale-exemplo.atlassian.net',       'ricardo.monteiro@vale.com',            'TOKEN_FICTICIO_VALE',       NULL),
+(7,  'https://gerdau-exemplo.atlassian.net',     'fernanda.costa@gerdau.com',            'TOKEN_FICTICIO_GERDAU',     NULL),
+(8,  'https://suzano-exemplo.atlassian.net',     'andre.pacheco@suzano.com.br',          'TOKEN_FICTICIO_SUZANO',     NULL),
+(9,  'https://braskem-exemplo.atlassian.net',    'roberto.siqueira@braskem.com',         'TOKEN_FICTICIO_BRASKEM',    NULL),
+(10, 'https://ambev-exemplo.atlassian.net',      'marcos.vasconcelos@ambev.com.br',      'TOKEN_FICTICIO_AMBEV',      NULL);
+
 
 -- ===============================================
 -- USUÁRIOS (inclui as proto-personas)
