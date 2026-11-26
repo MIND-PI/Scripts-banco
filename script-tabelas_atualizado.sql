@@ -19,10 +19,27 @@ CREATE TABLE ativacao(
 	idFornecedor INT,
 	idCliente INT,
 	status TINYINT DEFAULT 1,
+	chave_projeto_cliente VARCHAR(20),
 	PRIMARY KEY(idFornecedor, idCliente),
 
 	FOREIGN KEY (idFornecedor) REFERENCES empresa(idEmpresa),
 	FOREIGN KEY (idCliente) REFERENCES empresa(idEmpresa)
+);
+
+CREATE TABLE jira_config(
+	idJiraConfig INT PRIMARY KEY AUTO_INCREMENT,
+	empresaId INT NOT NULL UNIQUE,
+	url_jira VARCHAR(255) NOT NULL,
+	email_api VARCHAR(200) NOT NULL,
+	token_api VARCHAR(512) NOT NULL,
+	chave_projeto VARCHAR(20) DEFAULT NULL,
+	data_criacao DATETIME DEFAULT CURRENT_TIMESTAMP,
+	data_atualizacao DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
+	status TINYINT DEFAULT 1,
+
+	CONSTRAINT fk_jira_config_empresa
+		FOREIGN KEY (empresaId)
+		REFERENCES empresa(idEmpresa)
 );
 
 CREATE TABLE usuario(
