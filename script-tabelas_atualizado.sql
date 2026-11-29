@@ -269,12 +269,12 @@ INSERT INTO jira_config
 (empresaId, url_jira, email_api, token_api, chave_projeto)
 VALUES
 -- Fornecedores (um projeto para todos os clientes)
-(1,  'https://siemens-exemplo.atlassian.net',    'lidia.almeida@siemens.com',            'TOKEN_FICTICIO_SIEMENS',    'CLP'),
+(1,  'https://testes-1.atlassian.net', 'mariana.xavier@sptech.school', 'ATATT3xFfGF0FX8VUnepOIB1NTpUUN5Fwkg51v7KhOX8P6IAi_1TjSr-r1Nm62qrYPS4QY7e6lbpSrSp_MMXZhGIXZOkclMwZPUn3VKSnTJXeDfPYpBYMOnCS-6duu9szJHU_ndO6kYD_EVMlCN5XZ7gZ4mbu2sm9o6KOhxg7KOsFihpP6jd4hA=C09E4675',    'KAN'),
 (2,  'https://schneider-exemplo.atlassian.net',  'paulo.vieira@schneider-electric.com',  'TOKEN_FICTICIO_SCHNEIDER',  'CLP'),
 (3,  'https://rockwell-exemplo.atlassian.net',   'sergio.lopes@rockwellautomation.com',  'TOKEN_FICTICIO_ROCKWELL',   'CLP'),
 
 -- Clientes (chave fica em ativacao)
-(4,  'https://mitsubishi-exemplo.atlassian.net', 'rogerio.andrade@mitsubishi.com',       'TOKEN_FICTICIO_MITSUBISHI', NULL),
+(4,  'https://clientteam.atlassian.net', 'mariana.xavier@sptech.school',       'ATATT3xFfGF0FX8VUnepOIB1NTpUUN5Fwkg51v7KhOX8P6IAi_1TjSr-r1Nm62qrYPS4QY7e6lbpSrSp_MMXZhGIXZOkclMwZPUn3VKSnTJXeDfPYpBYMOnCS-6duu9szJHU_ndO6kYD_EVMlCN5XZ7gZ4mbu2sm9o6KOhxg7KOsFihpP6jd4hA=C09E4675', NULL),
 (5,  'https://petrobras-exemplo.atlassian.net',  'carlos.mendes@petrobras.com',          'TOKEN_FICTICIO_PETROBRAS',  NULL),
 (6,  'https://vale-exemplo.atlassian.net',       'ricardo.monteiro@vale.com',            'TOKEN_FICTICIO_VALE',       NULL),
 (7,  'https://gerdau-exemplo.atlassian.net',     'fernanda.costa@gerdau.com',            'TOKEN_FICTICIO_GERDAU',     NULL),
